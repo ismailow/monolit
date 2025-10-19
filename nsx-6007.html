@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>НСХ 6007 — Монолит</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header (как на главной) -->
+  <header class="header container">
+    <div class="logo">
+      <a href="index.html">
+        <img src="img/logo1.png" alt="Логотип Монолит">
+      </a>
+    </div>
+    <nav class="nav">
+      <a href="index.html#about">О компании</a>
+      <a href="index.html#catalog">Продукция</a>
+      <!-- <a href="index.html#benefits">Преимущества</a> -->
+      <a href="index.html#certificates">Сертификаты</a>
+      <a href="index.html#callback">Контакты</a>
+    </nav>
+    <div class="contacts">
+      <a href="tel:+79601275850" class="contact-link">📞 +7 (960) 127-58-50</a>
+      <a href="mailto:m_onolit@mail.ru" class="contact-link">✉️ m_onolit@mail.ru</a>
+    </div>
+    <div class="header-actions">
+      <button class="burger-toggle" aria-label="Открыть меню">☰</button>
+      <button class="contact-toggle" aria-label="Контакты">📞</button>
+    </div>
+  </header>
+
+  <!-- Основной блок -->
+  <section class="hybrid-page container">
+    <div class="hybrid-top">
+      <div class="hybrid-image-wrapper">
+        <img src="https://sputnik-ag.ru/sites/default/files/styles/product_full_thumb/public/2025-07/podsolnechnik-300x167.jpg?itok=UbmXzLjF" alt="НСХ 6009" class="hybrid-image">
+      </div>
+
+      <div class="hybrid-info">
+        <h1 class="hybrid-title">НСХ 6007</h1>
+
+        <div class="hybrid-params">
+          <div class="hybrid-param">
+            <img class="hybrid-icon" src="./icons/leaf.svg"/> <!-- Заглушка для иконки -->
+            <div class="param-text">
+              <span class="param-label">Технология</span>
+              <span class="param-value">Экспресс</span>
+            </div>
+          </div>
+
+          <div class="hybrid-param">
+            <img class="hybrid-icon" src="./icons/virus.svg" alt=""> <!-- Заглушка для иконки -->
+            <div class="param-text">
+              <span class="param-label">Устойчивость к заразихе</span>
+              <span class="param-value">A–Е</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Характеристики -->
+    <section class="hybrid-features">
+      <h2 class="hybrid-title">Характеристики</h2>
+      <ul class="hybrid-features__list">
+        <li class="hybrid-features__item">Относится к простому типу гибрида.</li>
+        <li class="hybrid-features__item">Направление применения: масличный.</li>
+        <li class="hybrid-features__item">Период полного созревания составляет 105-107 дней. На начальном этапе роста интенсивность достаточно высокая.</li>
+        <li class="hybrid-features__item">Облиственность отличная. С появлением бутонов листья целиком закрывают почву. Стебель средней толщины, корни мощные и сильно разветвлены.</li>
+        <li class="hybrid-features__item">Корзинка представляет собой выпуклую тонкую форму.</li>
+        <li class="hybrid-features__item">Содержание масла в зерне подсолнечника составляет 48-51%, лузжистость – 22-25 процентов.</li>
+        <li class="hybrid-features__item">Семянка удлиненная, черного цвета.</li>
+        <li class="hybrid-features__item">Средний диаметр корзинки 21-25 см.</li>
+        <li class="hybrid-features__item">Средняя масса 1000 семян 60-70 г.</li>
+        <li class="hybrid-features__item">Средняя высота растения 140-160 см.</li>
+      </ul>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="hybrid-benefits">
+      <h2 class="hybrid-title">Преимущества</h2>
+      <ul class="hybrid-benefits__list">
+        <li class="hybrid-benefits__item"><img src="./icons/check.svg" class="hybrid-benefits__icon" />Высокая устойчивость к полеганию;</li>
+        <li class="hybrid-benefits__item"><img src="./icons/check.svg" class="hybrid-benefits__icon" />Легко переносит как воздушную, так и почвенную засуху;</li>
+        <li class="hybrid-benefits__item"><img src="./icons/check.svg" class="hybrid-benefits__icon" />Имеет стойкость к осыпанию;</li>
+        <li class="hybrid-benefits__item"><img src="./icons/check.svg" class="hybrid-benefits__icon" />Отличается высокой устойчивостью к 5 расам заразихи: A, B, C, D, E;</li>
+        <li class="hybrid-benefits__item"><img src="./icons/check.svg" class="hybrid-benefits__icon" />Обладает устойчивостью к таким болезням и вредителям, как ржавчина, фомопсис, подсолнечниковая моль;</li>
+        <li class="hybrid-benefits__item"><img src="./icons/check.svg" class="hybrid-benefits__icon" />Толерантен к гербицидам, которые относятся к группе сульфонилмочевины.</li>
+      </ul>
+    </section>
+  </section>
+
+  <!-- Блок обратной связи (как на главной) -->
+  <section id="callback" class="section callback">
+    <div class="container">
+      <h2>Заказать звонок</h2>
+      <form id="callbackForm" class="callback-form">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="text" placeholder="Телефон" required>
+        <button type="submit" class="btn">Отправить заявку</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="logo">
+            <img src="./img/logo1-removebg-preview.png" alt="Логотип Монолит">
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Меню</h3>
+          <nav class="footer-nav">
+            <a href="#about">О компании</a>
+            <a href="#catalog">Продукция</a>
+            <a href="#benefits">Преимущества</a>
+            <a href="#certificates">Сертификаты</a>
+            <a href="#contacts">Контакты</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h3>Контакты</h3>
+          <p>📍 Воронежская область, Богучарский район, с. Залиман, ул. Малаховского, д. 121б, 396784</p>
+          <div class="contacts">
+            <a href="tel:+79601275850" class="contact-link">📞 +7 (960) 127-58-50</a>
+            <a href="mailto:m_onolit@mail.ru" class="contact-link">✉️ m_onolit@mail.ru</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-map">
+        <div style="position:relative;overflow:hidden;">
+          <a href="https://yandex.ru/maps?utm_medium=mapframe&utm_source=maps" style="color:#eee;font-size:12px;position:absolute;top:0px;">Яндекс Карты</a>
+          <a href="https://yandex.ru/maps/10672/voronezh-oblast/house/ulitsa_malakhovskogo_121b/YEkYcwBoSEAHQFpjfXV1eXlnYQ==/?ll=40.578150%2C49.948545&utm_medium=mapframe&utm_source=maps&z=16.61" style="color:#eee;font-size:12px;position:absolute;top:14px;">Улица Малаховского, 121Б — Яндекс Карты</a>
+          <iframe src="https://yandex.ru/map-widget/v1/?ll=40.578150%2C49.948545&mode=whatshere&whatshere%5Bpoint%5D=40.577861%2C49.948616&whatshere%5Bzoom%5D=17&z=16.61" width="560" height="400" frameborder="1" allowfullscreen="true" style="position:relative;"></iframe>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Монолит. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="contact-modal">
+    <div class="contact-modal-content">
+      <button class="close-contact-modal">✖</button>
+      <p>📞 +7 (960) 127-58-50</p>
+      <p>✉️ m_onolit@mail.ru</p>
+    </div>
+  </div>
+
+  <div class="mobile-menu">
+    <button class="close-menu">✖</button>
+    <a href="index.html#about">О компании</a>
+    <a href="index.html#catalog">Продукция</a>
+    <a href="index.html#benefits">Преимущества</a>
+    <a href="index.html#certificates">Сертификаты</a>
+    <a href="index.html#contacts">Контакты</a>
+  </div>
+  <div class="menu-overlay"></div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
