@@ -76,19 +76,19 @@
       <div class="card">
         <img src="https://sputnik-ag.ru/sites/default/files/styles/product_full_thumb/public/2025-07/podsolnechnik-300x167.jpg?itok=UbmXzLjF" alt="Гибрид 1">
         <h3>НСХ 6007</h3>
-        <p>Высокая урожайность, устойчивость к засухе, технология Clearfield</p>
+        <p>Высокая урожайность, устойчивость к засухе, технология Express</p>
         <a href="nsx-6007.html" class="btn">Подробнее</a>
       </div>
       <div class="card">
         <img src="https://sputnik-ag.ru/sites/default/files/styles/product_full_thumb/public/2025-07/189109-1-300x300.jpg?itok=IEDu9C6S" alt="Гибрид 2">
         <h3>НСХ 6009</h3>
-        <p>Высокая урожайность, устойчивость к болезням</p>
+        <p>Высокая урожайность, устойчивость к болезням, технология Clearfield</p>
         <a href="nsx-6009.html" class="btn">Подробнее</a>
       </div>
       <div class="card">
         <img src="https://sputnik-ag.ru/sites/default/files/styles/product_full_thumb/public/2025-07/1085666002.jpg?itok=vj0bdpXR" alt="Гибрид 3">
         <h3>Грандстар 50</h3>
-        <p>Адаптирован к климату, отличные показатели масла</p>
+        <p>Адаптирован к климату, отличные показатели масла, технология Clearfield</p>
         <a href="grandstar-50.html" class="btn">Подробнее</a>
       </div>
     </div>
@@ -140,12 +140,21 @@
     <div class="container">
       <h2>Заказать звонок</h2>
       <form id="callbackForm" class="callback-form">
-        <input type="text" placeholder="Ваше имя" required>
-        <input type="text" placeholder="Телефон" required>
+        <div class="input-wrapper">
+          <input type="text" id="callbackName" placeholder="Ваше имя" required>
+          <small id="nameError" class="error-message"></small>
+        </div>
+        <div class="input-wrapper">
+          <input type="text" id="callbackPhone" placeholder="Телефон" required>
+          <small id="phoneError" class="error-message"></small>
+        </div>
         <button type="submit" class="btn">Отправить заявку</button>
       </form>
     </div>
   </section>
+
+
+
 
   <!-- Footer -->
   <footer class="footer">
@@ -209,10 +218,7 @@
   </div>
   <div class="menu-overlay"></div>
 
-
-
-
-  <script src="pdfjs/pdf.js"></script>
+  <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
   <script src="scripts.js"></script>
 </body>
 </html>
